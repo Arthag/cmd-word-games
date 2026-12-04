@@ -26,6 +26,5 @@ if (!MOVES.includes(playerMove)) {
 const computerMove = getComputerMove();
 const result = getResult(playerMove, computerMove);
 
-console.log(`You played: ${playerMove}`);
-console.log(`Computer played: ${computerMove}`);
-console.log(`Result: ${result}`);
+console.log(`You chose ${playerMove}. Computer played ${computerMove}`);
+console.log(`You ${result}${result === 'draw' ? '...' : '!'}`);
