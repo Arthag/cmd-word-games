@@ -7,7 +7,9 @@ based on HTML, CSS, Javascript, Node.js.
 Claude Code is used to develop it.
 
 # Contents
-**Rock paper scissors**
+
+**Rock paper scissors
+
 The well known Rock, paper, scrissors game. 
 The User chose an option and the NPC chose one to, 
 the result will be presented and shows win, lose or draw. 
